@@ -40,7 +40,7 @@ namespace ListNums
                 {
                     Console.WriteLine("Invalid index.");
                 }
-            Console.WriteLine("The total of numbers is: " + All.Count());
+            Console.WriteLine("The total is: " + All.Count());
                 for(int i = 0; i <= All.Count; i++)
                 {
                 Console.WriteLine(i+1 + ". " + All[i]);
