@@ -1,0 +1,52 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace ListNums
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.Write("Enter numbers: ");
+            List<int> All = Console.ReadLine().Split(' ').Select(int.Parse).ToList(); 
+
+            Console.Write("After Add: ");
+                All.Add(60);
+                Console.WriteLine(string.Join(" ", All));
+            Console.Write("After Insert: ");
+            All.Insert(0, 60);
+            Console.WriteLine(string.Join(" ", All));
+            Console.Write("After Remove: ");
+                if(All.Count > 3)
+                {
+                    All.Remove(All[2]);
+                Console.WriteLine(string.Join(" ", All));
+                }
+                else
+                {
+                    Console.WriteLine("There isn't a number.");
+                }
+            int index = int.Parse(Console.ReadLine());
+            Console.Write("After RemoveAt: ");
+                if (index > 0 && index < All.Count)
+                {
+                    All.RemoveAt(index);
+                    Console.WriteLine(string.Join(" ", All));
+                }
+                else
+                {
+                    Console.WriteLine("Invalid index.");
+                }
+            Console.WriteLine("The total of numbers is: " + All.Count());
+                for(int i = 0; i <= All.Count; i++)
+                {
+                Console.WriteLine(i+1 + ". " + All[i]);
+                }
+            
+
+        }
+    }
+}
