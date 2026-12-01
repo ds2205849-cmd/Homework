@@ -1,0 +1,38 @@
+  static void Main(string[] args)
+  {
+      //реш.1
+
+      Console.Write("Enter word: ");
+      string word = Console.ReadLine();
+      Console.Write("Enter number: ");
+      int n = int.Parse(Console.ReadLine());
+      string result = "";
+      for (int i = 0; i < n; i++)
+      {
+          if (i > 0)
+          {
+              result += " - ";
+          }
+          result += word;
+      }
+      Console.WriteLine(result);
+
+
+      //реш.2
+
+      StringBuilder stringBuilder = new StringBuilder();
+      Console.Write("Enter word: ");
+      string word = Console.ReadLine();
+      Console.Write("Enter number: ");
+      int n = int.Parse(Console.ReadLine());
+      for (int i = 0; i < n; i++)
+      {
+          if (i > 0)
+          {
+              stringBuilder.Append(" - ");
+          }
+          stringBuilder.Append(word);
+
+      }
+      Console.WriteLine(stringBuilder.ToString());
+  }
